@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Low-Resource Language NLP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h1>Low-Resource NLP</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#" class="nav-link active" data-page="home">Home</a>
+                    <a href="#" class="nav-link" data-page="datasets">Datasets</a>
+                    <a href="#" class="nav-link" data-page="tools">NLP Tools</a>
+                    <a href="#" class="nav-link" data-page="training">Training</a>
+                </nav>
+                <div class="theme-toggle">
+                    <button id="theme-btn"><i class="fas fa-moon"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Page -->
+            <section id="home" class="page active">
+                <div class="hero">
+                    <h1>Empowering Low-Resource Languages with NLP</h1>
+                    <p>Building tools and resources for underrepresented languages worldwide</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" data-page="datasets">Explore Datasets</button>
+                        <button class="btn btn-secondary" data-page="tools">Try NLP Tools</button>
+                    </div>
+                </div>
+                
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-database"></i></div>
+                        <h3>Resource Hub</h3>
+                        <p>Access datasets and models for low-resource languages</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Model Training</h3>
+                        <p>Train custom models with our simplified interface</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-tools"></i></div>
+                        <h3>NLP Tools</h3>
+                        <p>Use our tools for translation, analysis, and more</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-users"></i></div>
+                        <h3>Community</h3>
+                        <p>Join our community of language enthusiasts</p>
+                    </div>
+                </div>
+                
+                <div class="languages">
+                    <h2>Supported Languages</h2>
+                    <div class="language-grid">
+                        <div class="language-item">Nepali (ne)</div>
+                        <div class="language-item">Kinyarwanda (rw)</div>
+                        <div class="language-item">Shona (sn)</div>
+                        <div class="language-item">Yoruba (yo)</div>
+                        <div class="language-item">Sinhala (si)</div>
+                        <div class="language-item">Bambara (bm)</div>
+                        <div class="language-item">Cebuano (ceb)</div>
+                        <div class="language-item">Tswana (tn)</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Datasets Page -->
+            <section id="datasets" class="page">
+                <div class="page-header">
+                    <h1>Low-Resource Language Datasets</h1>
+                    <p>Find and contribute datasets for underrepresented languages</p>
+                </div>
+                
+                <div class="dataset-container">
+                    <div class="dataset-list">
+                        <div class="dataset-card">
+                            <div class="dataset-header">
+                                <h3>Nepali News Corpus</h3>
+                                <span class="language-tag">ne</span>
+                            </div>
+                            <div class="dataset-info">
+                                <p><i class="fas fa-file-alt"></i> 15,000 samples</p>
+                                <p><i class="fas fa-info-circle"></i> News articles in Nepali language</p>
+                            </div>
+                            <div class="dataset-actions">
+                                <button class="btn btn-primary">Download</button>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+                        
+                        <div class="dataset-card">
+                            <div class="dataset-header">
+                                <h3>Kinyarwanda Tweets</h3>
+                                <span class="language-tag">rw</span>
+                            </div>
+                            <div class="dataset-info">
+                                <p><i class="fas fa-file-alt"></i> 8,500 samples</p>
+                                <p><i class="fas fa-info-circle"></i> Social media posts in Kinyarwanda</p>
+                            </div>
+                            <div class="dataset-actions">
+                                <button class="btn btn-primary">Download</button>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+                        
+                        <div class="dataset-card">
+                            <div class="dataset-header">
+                                <h3>Shona Folktales</h3>
+                                <span class="language-tag">sn</span>
+                            </div>
+                            <div class="dataset-info">
+                                <p><i class="fas fa-file-alt"></i> 3,200 samples</p>
+                                <p><i class="fas fa-info-circle"></i> Traditional stories in Shona</p>
+                            </div>
+                            <div class="dataset-actions">
+                                <button class="btn btn-primary">Download</button>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+                        
+                        <div class="dataset-card">
+                            <div class="dataset-header">
+                                <h3>Yoruba Proverbs</h3>
+                                <span class="language-tag">yo</span>
+                            </div>
+                            <div class="dataset-info">
+                                <p><i class="fas fa-file-alt"></i> 1,800 samples</p>
+                                <p><i class="fas fa-info-circle"></i> Cultural proverbs in Yoruba</p>
+                            </div>
+                            <div class="dataset-actions">
+                                <button class="btn btn-primary">Download</button>
+                                <button class="btn btn-secondary">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="upload-panel">
+                        <h2>Upload New Dataset</h2>
+                        <div class="upload-form">
+                            <div class="form-group">
+                                <label for="dataset-name">Dataset Name</label>
+                                <input type="text" id="dataset-name" placeholder="e.g., Nepali Poetry Collection">
+                            </div>
+                            <div class="form-group">
+                                <label for="language-code">Language Code</label>
+                                <input type="text" id="language-code" placeholder="e.g., ne">
+                            </div>
+                            <div class="form-group">
+                                <label for="description">Description</label>
+                                <textarea id="description" rows="3" placeholder="Brief description of the dataset"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="file-upload">Upload File</label>
+                                <div class="file-upload">
+                                    <input type="file" id="file-upload">
+                                    <label for="file-upload" class="file-label">
+                                        <i class="fas fa-cloud-upload-alt"></i> Choose File
+                                    </label>
+                                    <span id="file-name">No file selected</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" id="upload-btn">Upload Dataset</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NLP Tools Page -->
+            <section id="tools" class="page">
+                <div class="page-header">
+                    <h1>NLP Tools for Low-Resource Languages</h1>
+                    <p>Analyze text in underrepresented languages with our tools</p>
+                </div>
+                
+                <div class="tools-container">
+                    <div class="tool-panel">
+                        <div class="tool-controls">
+                            <div class="form-group">
+                                <label for="language-select">Select Language</label>
+                                <select id="language-select">
+                                    <option value="ne">Nepali (ne)</option>
+                                    <option value="rw">Kinyarwanda (rw)</option>
+                                    <option value="sn">Shona (sn)</option>
+                                    <option value="yo">Yoruba (yo)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="task-select">Select Task</label>
+                                <select id="task-select">
+                                    <option value="sentiment">Sentiment Analysis</option>
+                                    <option value="translation">Translation</option>
+                                    <option value="ner">Named Entity Recognition</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="text-input">Enter Text</label>
+                                <textarea id="text-input" rows="5" placeholder="Enter text in the selected language..."></textarea>
+                            </div>
+                            <button class="btn btn-primary" id="analyze-btn">Analyze Text</button>
+                        </div>
+                    </div>
+                    
+                    <div class="results-panel">
+                        <h2>Analysis Results</h2>
+                        <div id="results-container" class="results-container">
+                            <div class="placeholder">
+                                <i class="fas fa-chart-line"></i>
+                                <p>Results will appear here after analysis</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Training Page -->
+            <section id="training" class="page">
+                <div class="page-header">
+                    <h1>Model Training</h1>
+                    <p>Train custom models for low-resource languages</p>
+                </div>
+                
+                <div class="training-container">
+                    <div class="training-form">
+                        <div class="form-group">
+                            <label for="model-name">Model Name</label>
+                            <input type="text" id="model-name" placeholder="e.g., Nepali Sentiment Model">
+                        </div>
+                        <div class="form-group">
+                            <label for="dataset-select">Select Dataset</label>
+                            <select id="dataset-select">
+                                <option value="nepali-news">Nepali News Corpus</option>
+                                <option value="kinyarwanda-tweets">Kinyarwanda Tweets</option>
+                                <option value="shona-folktales">Shona Folktales</option>
+                                <option value="yoruba-proverbs">Yoruba Proverbs</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="model-type">Model Type</label>
+                            <select id="model-type">
+                                <option value="sentiment">Sentiment Analysis</option>
+                                <option value="translation">Translation</option>
+                                <option value="ner">Named Entity Recognition</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="epochs">Epochs</label>
+                            <input type="number" id="epochs" value="3" min="1" max="10">
+                        </div>
+                        <div class="form-group">
+                            <label for="batch-size">Batch Size</label>
+                            <input type="number" id="batch-size" value="32" min="8" max="128">
+                        </div>
+                        <button class="btn btn-primary" id="train-btn">Start Training</button>
+                    </div>
+                    
+                    <div class="training-status">
+                        <h2>Training Status</h2>
+                        <div id="training-status" class="status-container">
+                            <div class="placeholder">
+                                <i class="fas fa-cogs"></i>
+                                <p>Training status will appear here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h2>Low-Resource NLP</h2>
+                </div>
+                <div class="footer-links">
+                    <a href="#">About</a>
+                    <a href="#">Documentation</a>
+                    <a href="#">Community</a>
+                    <a href="#">GitHub</a>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2023 Low-Resource NLP Project. Open source and community-driven.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
